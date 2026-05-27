@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SistemaEmisionSegurosLafise")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0fca85b190d4cc5faf1f879956dc75c683ee9334")]
 [assembly: System.Reflection.AssemblyProductAttribute("SistemaEmisionSegurosLafise")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SistemaEmisionSegurosLafise")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

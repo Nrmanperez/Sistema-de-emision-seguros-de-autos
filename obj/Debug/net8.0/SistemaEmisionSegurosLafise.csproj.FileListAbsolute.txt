@@ -142,3 +142,4 @@
 /Users/normanantonioperezortega/Projects/SistemaEmisionSegurosLafise/obj/Debug/net8.0/SistemaEmisionSegurosLafise.pdb
 /Users/normanantonioperezortega/Projects/SistemaEmisionSegurosLafise/obj/Debug/net8.0/SistemaEmisionSegurosLafise.genruntimeconfig.cache
 /Users/normanantonioperezortega/Projects/SistemaEmisionSegurosLafise/obj/Debug/net8.0/ref/SistemaEmisionSegurosLafise.dll
+/Users/normanantonioperezortega/Projects/SistemaEmisionSegurosLafise/obj/Debug/net8.0/SistemaEmisionSegurosLafise.sourcelink.json
