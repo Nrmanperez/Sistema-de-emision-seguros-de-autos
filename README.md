@@ -7,7 +7,7 @@ API REST desarrollada con **ASP.NET Core 8** + **Entity Framework Core** + **SQL
 ## ⚙️ Requisitos Previos
 
 - [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
-- SQL Server (local, Docker o Azure SQL)
+- SQL Server (local, Docker)
 - EF Core CLI: `dotnet tool install --global dotnet-ef`
 
 ---
@@ -18,18 +18,20 @@ API REST desarrollada con **ASP.NET Core 8** + **Entity Framework Core** + **SQL
 
 ```bash
 git clone <url-repositorio>
-cd SistemaEmisionSegurosLafise
+cd Sistema-de-emision-seguros-de-autos
 ```
 
 ### 2. Preparar la base de datos (SQL Server)
 
-Si no tienes una instancia de SQL Server instalada, la forma más rápida para evaluar el proyecto es levantando un contenedor con **Docker**:
+Si no tienes una instancia de SQL Server instalada, deberas levantar un contenedor con **Docker**:
 
 ```bash
-docker run -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=LafisePass123!" -p 1433:1433 --name sqlserver-lafise -d mcr.microsoft.com/mssql/server:2022-latest
+docker run -e ACCEPT_EULA=Y -e MSSQL_SA_PASSWORD='LafisePass123!' -p 1433:1433 --name sqlserver-lafise -d mcr.microsoft.com/azure-sql-edge
 ```
 
 *(Las credenciales de este comando coinciden por defecto con las que ya están configuradas en `appsettings.json`)*.
+
+*(Por defecto de la prueba, las credenciales son sa y LafisePass123!) quemadas en el codigo pero deberian ir en unas variables de entorno*
 
 ### 3. Configurar e Inicializar la base de datos (Elegir UNA opción)
 
