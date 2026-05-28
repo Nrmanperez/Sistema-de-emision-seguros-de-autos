@@ -1,0 +1,129 @@
+{
+  "info": {
+    "_postman_id": "8ceeb4f8-f3e6-4dbc-b5ad-b8103c207906",
+    "name": "API Seguros LAFISE",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "23206096"
+  },
+  "item": [
+    {
+      "name": "Obtener catalogos (Clientes y Coberturas)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/catalogos",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "catalogos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Emitir nueva poliza",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"clienteId\": 1,\n    \"vehiculo\": {\n        \"placa\": \"M-123456\",\n        \"marca\": \"Toyota\",\n        \"modelo\": \"Hilux\",\n        \"año\": 2024,\n        \"valorComercial\": 25000.00\n    },\n    \"CoberturaIds\": [1, 2]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/polizas/emitir",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "polizas",
+            "emitir"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Consultar poliza por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/polizas/3",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "polizas",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Historial de polizas emitidas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/polizas",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "polizas"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": ""
+    }
+  ]
+}

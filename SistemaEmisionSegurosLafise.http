@@ -1,0 +1,6 @@
+@SistemaEmisionSegurosLafise_HostAddress = http://localhost:5092
+
+GET {{SistemaEmisionSegurosLafise_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
