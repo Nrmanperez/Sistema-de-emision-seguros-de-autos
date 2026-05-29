@@ -67,3 +67,5 @@ Una vez iniciada la aplicación, abre en tu navegador la interfaz de Swagger par
 https://localhost:7XXX/
 ```
 *(El puerto exacto se mostrará en la consola al ejecutar `dotnet run`)*
+
+Se incluyo la colleccion Posman en la raiz del proyecto
